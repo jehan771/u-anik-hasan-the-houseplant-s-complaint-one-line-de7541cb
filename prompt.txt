@@ -1,0 +1,6 @@
+Write the single text message a houseplant sends its owner after a week
+without water. One line, at most 20 words, in the plant's own voice: a dry
+complaint or deadpan accusation with a real twist — not a cute plea, not a
+predictable pun, no photosynthesis / drama-queen / bare "water me" recycling.
+Leaves, soil, light and thirst shape the complaint; the strongest word lands
+last. Output: exactly that one line in /output/entry.txt, no trailing newline.
